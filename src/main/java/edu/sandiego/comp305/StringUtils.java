@@ -1,14 +1,16 @@
 package edu.sandiego.comp305;
 
 public class StringUtils {
-    public static String reverseString(String input) {
-        String reverseInput = "";
-        int indexStart = input.length() - 1;
+    private StringUtils() {}
+
+    public static String reverseString(final String input) {
+        final StringBuilder reverseInput = new StringBuilder();
+        final int indexStart = input.length() - 1;
 
         for (int i = indexStart; i >= 0; i--) {
-            reverseInput += input.charAt(i);
+            reverseInput.append(input.charAt(i));
         }
 
-        return reverseInput;
+        return reverseInput.toString();
     }
 }

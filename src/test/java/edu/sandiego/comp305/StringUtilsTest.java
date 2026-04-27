@@ -12,7 +12,9 @@ public class StringUtilsTest {
 
     @Test
     void reverseLongString() {
-        assertEquals("ponmlkjihgfedcba", StringUtils.reverseString("abcdefghijklmnop"));
+        String input = "abcdefghijklmnop";
+        String inputReversed = "ponmlkjihgfedcba";
+        assertEquals(inputReversed, StringUtils.reverseString(input));
     }
 
     @Test
